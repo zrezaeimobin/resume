@@ -1,6 +1,6 @@
 # Zohair Karim Zwari — Resume & Portfolio
 
-A responsive, trilingual resume and portfolio for my work in digital marketing strategy, company leadership, medical tourism, negotiation, web development and projects involving Iraq. The original Foliox dark-purple and cyan palette, background artwork and mouse-circle effect are restored, with Google Fonts Vazirmatn throughout.
+A responsive, bilingual resume and portfolio for my work in digital marketing strategy, company leadership, medical tourism, negotiation, web development and projects involving Iraq. The original Foliox dark-purple and cyan palette, background artwork and mouse-circle effect are restored, with Google Fonts Vazirmatn throughout.
 
 **Website:** https://resume.mobinq.com/
 
@@ -13,29 +13,28 @@ A responsive, trilingual resume and portfolio for my work in digital marketing s
 - Eye-care communication and web presence through ShirazEye.
 - Fish-feed export sales experience with Fitall, focused on the Iraqi market.
 - Strong negotiation skills and deep knowledge of Iraq, its language, culture and business context.
-- Near-native English; native Arabic and Persian (raised bilingual); A2 German.
+- Near-native English; native Arabic; A2 German.
 
 **Email:** zrezaeimobin@gmail.com
 
 **Iran phone:** +98 937 831 9583
 
-**WhatsApp (all three languages):** +9647884500002 — https://wa.me/9647884500002
+**WhatsApp:** +9647884500002 — https://wa.me/9647884500002
 
 ## Languages
 
-The persistent language switcher pairs language names with the requested flags:
+The language switcher offers English and Arabic:
 
 - 🇺🇸 [English](https://resume.mobinq.com/?lang=en)
-- 🇮🇷 [فارسی](https://resume.mobinq.com/?lang=fa)
 - 🇮🇶 [العربية](https://resume.mobinq.com/?lang=ar)
 
-Language selection updates content, document direction, page title, metadata and accessible labels. The choice is saved locally when browser storage is available; an explicit `?lang=` link takes precedence. The English content remains readable without JavaScript.
+Language selection updates content, document direction, page title, metadata and accessible labels. The choice is saved locally when browser storage is available; an explicit `?lang=` link takes precedence. Supported languages are English (`?lang=en`) and Arabic (`?lang=ar`). The English content remains readable without JavaScript.
 
 ## Maintenance
 
 - `index.html`: semantic page markup and English fallback content.
 - `css/style.css`: responsive layout, RTL spacing, contrast, keyboard focus, reduced motion and print styling.
-- `js/translations.js`: the English, Persian and Arabic dictionaries. Keep translation keys consistent, and update the English fallback markup when changing English copy.
+- `js/translations.js`: the English and Arabic dictionaries. Keep translation keys consistent, and update the English fallback markup when changing English copy.
 - `js/init.js`: language selection, responsive menu, section navigation, scroll entrance animations, the original circular cursor and hover tilt, and printing. Animations run on desktop and mobile, respect reduced-motion preferences, and stop before printing or when keyboard focus enters an animating element.
 - `img/hero/avatar.png`: existing profile portrait.
 - `fonts/Vazirmatn.ttf`: a local copy of the variable [Google Fonts Vazirmatn](https://github.com/google/fonts/tree/main/ofl/vazirmatn) font, covered by `fonts/OFL.txt`. Hosting it with the page keeps typography available when Google’s font CDN is unreachable.
