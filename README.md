@@ -38,11 +38,11 @@ Language selection updates content, document direction, page title, metadata and
 - `js/init.js`: language selection, responsive menu, section navigation, scroll entrance animations, the original circular cursor and hover tilt, and printing. Animations run on desktop and mobile, respect reduced-motion preferences, and stop before printing or when keyboard focus enters an animating element.
 - `img/hero/avatar.png`: existing profile portrait.
 - `fonts/Vazirmatn.ttf`: a local copy of the variable [Google Fonts Vazirmatn](https://github.com/google/fonts/tree/main/ofl/vazirmatn) font, covered by `fonts/OFL.txt`. Hosting it with the page keeps typography available when Google’s font CDN is unreachable.
-- `img/flags/`: US, Iranian and Iraqi SVG flags from [flag-icons](https://github.com/lipis/flag-icons), distributed under the included MIT license.
+- `img/flags/`: US and Iraqi SVG flags from [flag-icons](https://github.com/lipis/flag-icons), distributed under the included MIT license.
 
 No build step or JavaScript framework is required. Run `python -m http.server 8765` from this directory to preview locally. Use the page’s print button to print or save the currently selected language as a PDF. Publishing uses the repository’s existing GitHub Pages configuration.
 
-The theme’s original background artwork is loaded from `img/hero/1.jpg`. Its cyan circular cursor, button wipe and gentle hover tilt are adapted to the current accessible, trilingual markup. Mouse effects run only with a fine pointer and hover support; they are disabled for touch input and reduced motion.
+The theme’s original background artwork is loaded from `img/hero/1.jpg`. Its cyan circular cursor, button wipe and gentle hover tilt are adapted to the current accessible, bilingual markup. Mouse effects run only with a fine pointer and hover support; they are disabled for touch input and reduced motion.
 
 WhatsApp contact buttons prefill a localized message with the selected language, page title, and current section URL (including `?lang=`), so the recipient can recognize the source of the enquiry. English fallback contact links also include source information without JavaScript.
 
