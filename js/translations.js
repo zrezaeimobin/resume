@@ -35,7 +35,6 @@ window.resumeTranslations = {
     "approach": "Strong negotiation, clear communication and practical knowledge of the Iraqi market.",
     "languagesTitle": "Three languages. One native.",
     "arabicName": "Arabic",
-    "persianName": "Persian",
     "nativeLanguage": "Native",
     "germanName": "German",
     "germanLevel": "A2",
