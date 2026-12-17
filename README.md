@@ -1,6 +1,6 @@
 # Zohair Karim Zwari — Resume & Portfolio
 
-A responsive, bilingual resume and portfolio for my work in digital marketing strategy, company leadership, medical tourism, negotiation, web development and projects involving Iraq. The original Foliox dark-purple and cyan palette, background artwork and mouse-circle effect are restored, with Google Fonts Vazirmatn throughout.
+A responsive, trilingual resume and portfolio for my work in digital marketing strategy, company leadership, medical tourism, negotiation, web development and projects involving Iraq. The original Foliox dark-purple and cyan palette, background artwork and mouse-circle effect are restored, with Google Fonts Vazirmatn throughout.
 
 **Website:** https://resume.mobinq.com/
 
@@ -13,36 +13,37 @@ A responsive, bilingual resume and portfolio for my work in digital marketing st
 - Eye-care communication and web presence through ShirazEye.
 - Fish-feed export sales experience with Fitall, focused on the Iraqi market.
 - Strong negotiation skills and deep knowledge of Iraq, its language, culture and business context.
-- Near-native English; native Arabic; A2 German.
+- Near-native English; native Arabic and Persian (raised bilingual); A2 German.
 
 **Email:** zrezaeimobin@gmail.com
 
 **Iran phone:** +98 937 831 9583
 
-**WhatsApp:** +9647884500002 — https://wa.me/9647884500002
+**WhatsApp (all three languages):** +9647884500002 — https://wa.me/9647884500002
 
 ## Languages
 
-The language switcher offers English and Arabic:
+The persistent language switcher pairs language names with the requested flags:
 
 - 🇺🇸 [English](https://resume.mobinq.com/?lang=en)
+- 🇮🇷 [فارسی](https://resume.mobinq.com/?lang=fa)
 - 🇮🇶 [العربية](https://resume.mobinq.com/?lang=ar)
 
-Language selection updates content, document direction, page title, metadata and accessible labels. The choice is saved locally when browser storage is available; an explicit `?lang=` link takes precedence. Supported languages are English (`?lang=en`) and Arabic (`?lang=ar`). The English content remains readable without JavaScript.
+Language selection updates content, document direction, page title, metadata and accessible labels. The choice is saved locally when browser storage is available; an explicit `?lang=` link takes precedence. The English content remains readable without JavaScript.
 
 ## Maintenance
 
 - `index.html`: semantic page markup and English fallback content.
 - `css/style.css`: responsive layout, RTL spacing, contrast, keyboard focus, reduced motion and print styling.
-- `js/translations.js`: the English and Arabic dictionaries. Keep translation keys consistent, and update the English fallback markup when changing English copy.
+- `js/translations.js`: the English, Persian and Arabic dictionaries. Keep translation keys consistent, and update the English fallback markup when changing English copy.
 - `js/init.js`: language selection, responsive menu, section navigation, scroll entrance animations, the original circular cursor and hover tilt, and printing. Animations run on desktop and mobile, respect reduced-motion preferences, and stop before printing or when keyboard focus enters an animating element.
 - `img/hero/avatar.png`: existing profile portrait.
 - `fonts/Vazirmatn.ttf`: a local copy of the variable [Google Fonts Vazirmatn](https://github.com/google/fonts/tree/main/ofl/vazirmatn) font, covered by `fonts/OFL.txt`. Hosting it with the page keeps typography available when Google’s font CDN is unreachable.
-- `img/flags/`: US and Iraqi SVG flags from [flag-icons](https://github.com/lipis/flag-icons), distributed under the included MIT license.
+- `img/flags/`: US, Iranian and Iraqi SVG flags from [flag-icons](https://github.com/lipis/flag-icons), distributed under the included MIT license.
 
 No build step or JavaScript framework is required. Run `python -m http.server 8765` from this directory to preview locally. Use the page’s print button to print or save the currently selected language as a PDF. Publishing uses the repository’s existing GitHub Pages configuration.
 
-The theme’s original background artwork is loaded from `img/hero/1.jpg`. Its cyan circular cursor, button wipe and gentle hover tilt are adapted to the current accessible, bilingual markup. Mouse effects run only with a fine pointer and hover support; they are disabled for touch input and reduced motion.
+The theme’s original background artwork is loaded from `img/hero/1.jpg`. Its cyan circular cursor, button wipe and gentle hover tilt are adapted to the current accessible, trilingual markup. Mouse effects run only with a fine pointer and hover support; they are disabled for touch input and reduced motion.
 
 WhatsApp contact buttons prefill a localized message with the selected language, page title, and current section URL (including `?lang=`), so the recipient can recognize the source of the enquiry. English fallback contact links also include source information without JavaScript.
 
