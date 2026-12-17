@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const translations = window.resumeTranslations;
-  const supported = ["en", "fa", "ar"];
+  const supported = ["en", "ar"];
   const root = document.documentElement;
   const menu = document.querySelector(".menu-toggle");
   const navigation = document.querySelector(".site-nav");
@@ -91,12 +91,11 @@
     const dictionary = translations[lang];
     const greetings = {
       en: "Hello Zohair, I am contacting you from your resume website.",
-      fa: "سلام، از طریق وب‌سایت رزومه شما پیام می‌دهم.",
       ar: "مرحباً زهير، أتواصل معك من موقع سيرتك الذاتية."
     };
-    const languageNames = { en: "English", fa: "فارسی", ar: "العربية" };
-    const pageLabels = { en: "Page", fa: "صفحه", ar: "الصفحة" };
-    const sourceLabels = { en: "Source", fa: "لینک صفحه", ar: "رابط الصفحة" };
+    const languageNames = { en: "English", ar: "العربية" };
+    const pageLabels = { en: "Page", ar: "الصفحة" };
+    const sourceLabels = { en: "Source", ar: "رابط الصفحة" };
     document.querySelectorAll("a[data-whatsapp-source]").forEach(link => {
       const source = new URL(window.location.href);
       source.searchParams.set("lang", lang);
